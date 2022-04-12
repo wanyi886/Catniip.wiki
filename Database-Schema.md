@@ -1,0 +1,1 @@
+![Database Schema](https://github.com/wanyi886/Captone-Project-Catniip/blob/main/wiki-images/database-schema.png)
