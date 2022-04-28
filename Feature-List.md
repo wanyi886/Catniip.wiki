@@ -15,11 +15,11 @@
 * A logged-in user can edit the quantity of a product in the shopping cart.
 * A logged-on user can delete the items in their shopping cart.
 
-# Order(if have time)
+# Order
 * A logged-in user can place orders
 * A logged-in user can see their transaction records
 
-# Category(if have time)
+# Category
 * User can see product lists based on different categories
 
 # Reviews(if have time)
