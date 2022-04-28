@@ -23,12 +23,12 @@
 # Category
 * User can see product lists based on different categories
 
-# Reviews(if have time)
+# Reviews(Coming soon)
 * A logged-in user can add reviews under a product.
 * A logged-in user can edit their own reviews.
 * A logged-in user can delete their own reviews.
 
-# Search(if have time)
+# Search(Coming soon)
 * User can search the products with keywords
 
 
