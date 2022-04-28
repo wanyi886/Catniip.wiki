@@ -18,6 +18,7 @@
 # Order
 * A logged-in user can place orders
 * A logged-in user can see their transaction records
+* A logged-in user can cancel their orders
 
 # Category
 * User can see product lists based on different categories
